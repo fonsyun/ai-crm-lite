@@ -1,0 +1,11 @@
+.env
+*.db
+__pycache__/
+_emb_cache.pkl
+_stdout.log
+_stderr.log
+_rec_test.txt
+_rec_test2.txt
+_suggestion_debug.txt
+*.pyc
+.DS_Store
