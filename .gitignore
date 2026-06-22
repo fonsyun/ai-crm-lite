@@ -1,5 +1,6 @@
 .env
 *.db
+products/
 __pycache__/
 _emb_cache.pkl
 _stdout.log

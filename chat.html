@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>东风汽车金融 · AI 智能顾问</title>
+<title>汽车金融 · AI 智能顾问</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--obsidian:#08090d;--graphite:#141720;--gunmetal:#1a1d28;--champagne:#c9a96e;--champagne-glow:rgba(201,169,110,0.12);--ice:#e6e8ef;--ice-dim:#989cb0;--ice-faint:#5c6070;--font-display:'Cormorant Garamond',serif;--font-body:'DM Sans','PingFang SC','Microsoft YaHei',sans-serif;--ease-out-expo:cubic-bezier(0.19,1,0.22,1)}
@@ -92,7 +92,7 @@ body{font-family:var(--font-body);background:var(--obsidian);color:var(--ice);di
 
 <div class="header">
   <div class="header-avatar">小</div>
-  <div class="header-info"><div class="header-name">东风小金</div><div class="header-sub">AI 智能金融顾问 · DeepSeek + RAG</div></div>
+  <div class="header-info"><div class="header-name">小金</div><div class="header-sub">AI 智能金融顾问 · DeepSeek + RAG</div></div>
   <div class="header-dot"></div>
 </div>
 
@@ -243,7 +243,7 @@ inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDef
 snd.addEventListener('click',()=>send(inp.value));
 qr.addEventListener('click',e=>{const b=e.target.closest('.quick-btn');if(b)send(b.dataset.msg)});
 
-setTimeout(()=>add('bot','您好，我是东风汽车金融智能顾问小金。请问有什么可以帮您的？'),500);
+setTimeout(()=>add('bot','您好，我是汽车金融智能顾问小金。请问有什么可以帮您的？'),500);
 
 // 人工接管轮询
 let tkBanner=null, tkPoll=null, tkLastMsg=0;

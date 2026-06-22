@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>东风汽车金融 · 数字区域经理看板</title>
+<title>汽车金融 · 数字区域经理看板</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:ital@0;1&display=swap" rel="stylesheet">
@@ -157,7 +157,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 
 <div class="app-shell">
   <aside class="sidebar">
-    <div class="brand"><div class="brand-mark">东</div><div class="brand-name">东风汽车金融</div><div class="brand-sub">Digital Command Center</div></div>
+    <div class="brand"><div class="brand-mark">东</div><div class="brand-name">汽车金融</div><div class="brand-sub">Digital Command Center</div></div>
     <nav><div class="nav-group">
       <div class="nav-label">工作台</div>
       <div class="nav-item active" data-page="leads"><svg class="nav-icon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="10" y="2" width="6" height="6" rx="1"/><rect x="2" y="10" width="6" height="6" rx="1"/><rect x="10" y="10" width="6" height="6" rx="1"/></svg>实时线索 <span class="nav-badge" id="badge-count">0</span></div>
@@ -192,7 +192,7 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:14px;">
           <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">姓名</label><input class="af-input" id="af-name" placeholder="客户姓名"></div>
           <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">年龄</label><input class="af-input" id="af-age" placeholder="如：35"></div>
-          <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">意向车型</label><input class="af-input" id="af-car" placeholder="如：岚图FREE"></div>
+          <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">意向车型</label><input class="af-input" id="af-car" placeholder="如：品牌AFree"></div>
           <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">预算</label><input class="af-input" id="af-budget" placeholder="如：25-35万"></div>
           <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">月收入(万)</label><input class="af-input" id="af-income" placeholder="如：2.5"></div>
           <div><label style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--ice-faint);">首付</label><input class="af-input" id="af-down" placeholder="如：8万"></div>
@@ -275,11 +275,11 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
         <div class="profile-card animate-in stagger-3">
           <div class="profile-card-title"><span class="live-dot gold"></span>🏎️ 车型咨询热度</div>
           <div style="display:flex;flex-direction:column;gap:10px;padding:10px 0;">
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">岚图FREE</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:92%;height:100%;background:linear-gradient(90deg,var(--champagne),#e0c78a);border-radius:4px;"></div></div><span class="glow-text gold" style="font-size:0.7rem;font-weight:600;">92</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">奕派eπ007</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:78%;height:100%;background:linear-gradient(90deg,#818cf8,#a5b4fc);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#818cf8;font-weight:600;">78</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">风神L7</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:65%;height:100%;background:linear-gradient(90deg,#4ade80,#86efac);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#4ade80;font-weight:600;">65</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">纳米01</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:51%;height:100%;background:linear-gradient(90deg,#fbbf24,#fcd34d);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#fbbf24;font-weight:600;">51</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">梦想家</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:38%;height:100%;background:linear-gradient(90deg,#f87171,#fca5a5);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#f87171;font-weight:600;">38</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">品牌AFree</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:92%;height:100%;background:linear-gradient(90deg,var(--champagne),#e0c78a);border-radius:4px;"></div></div><span class="glow-text gold" style="font-size:0.7rem;font-weight:600;">92</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">品牌B某型号</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:78%;height:100%;background:linear-gradient(90deg,#818cf8,#a5b4fc);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#818cf8;font-weight:600;">78</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">品牌CL7</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:65%;height:100%;background:linear-gradient(90deg,#4ade80,#86efac);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#4ade80;font-weight:600;">65</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">品牌D01</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:51%;height:100%;background:linear-gradient(90deg,#fbbf24,#fcd34d);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#fbbf24;font-weight:600;">51</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:80px;font-size:0.78rem;color:var(--ice-dim);">某MPV</span><div class="shimmer-bar" style="flex:1;height:8px;background:rgba(255,255,255,0.05);border-radius:4px;overflow:hidden;"><div style="width:38%;height:100%;background:linear-gradient(90deg,#f87171,#fca5a5);border-radius:4px;"></div></div><span style="font-size:0.7rem;color:#f87171;font-weight:600;">38</span></div>
           </div>
         </div>
         <!-- 区域分布 -->

@@ -1,5 +1,5 @@
-"""
-东风汽车金融 CRM — FastAPI 后端
+﻿"""
+汽车金融 CRM — FastAPI 后端
 LangGraph Agent 驱动 AI 对话 + 看板 API
 """
 import json
@@ -14,7 +14,7 @@ from langchain_core.messages import HumanMessage
 
 from agent import build_agent
 
-app = FastAPI(title="东风汽车金融 CRM")
+app = FastAPI(title="汽车金融 CRM")
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "crm.db")
 agent = build_agent()
 
@@ -326,7 +326,7 @@ def takeover_suggestions(body: TakeoverRequest):
     try:
         from agent import llm_strict
         from langchain_core.messages import HumanMessage
-        sug_prompt = """你是东风汽车金融的资深客户经理。客户刚才发来了一条消息，你需要快速回复。请生成3条适合直接发给客户的回复，用客服口吻，自然亲切，20字以内。
+        sug_prompt = """你是汽车金融的资深客户经理。客户刚才发来了一条消息，你需要快速回复。请生成3条适合直接发给客户的回复，用客服口吻，自然亲切，20字以内。
 
 客户消息：""" + customer_msg + """
 
@@ -398,10 +398,10 @@ def get_stats():
 @app.post("/api/demo/inject")
 def demo_inject():
     demos = [
-        {"name":"张先生","intent_model":"岚图FREE","budget":"25-35万","monthly_income":2.5,"down_payment":"8万","loan_term_preference":"36个月","risk_level":"低","confidence":0.88,"key_needs":"家庭用车","info_complete":True},
-        {"name":"李女士","intent_model":"东风马赫M9","budget":"40-50万","monthly_income":4.0,"down_payment":"15万","loan_term_preference":"48个月","risk_level":"低","confidence":0.92,"key_needs":"商务出行","info_complete":True},
+        {"name":"张先生","intent_model":"品牌AFree","budget":"25-35万","monthly_income":2.5,"down_payment":"8万","loan_term_preference":"36个月","risk_level":"低","confidence":0.88,"key_needs":"家庭用车","info_complete":True},
+        {"name":"李女士","intent_model":"东风某车型","budget":"40-50万","monthly_income":4.0,"down_payment":"15万","loan_term_preference":"48个月","risk_level":"低","confidence":0.92,"key_needs":"商务出行","info_complete":True},
         {"name":"王先生","intent_model":"问界M7","budget":"30-40万","monthly_income":3.0,"down_payment":"10万","loan_term_preference":"36个月","risk_level":"中","confidence":0.81,"key_needs":"犹豫中","info_complete":False},
-        {"name":"陈小姐","intent_model":"岚图FREE","budget":"20-30万","monthly_income":1.8,"down_payment":"5万","loan_term_preference":"36个月","risk_level":"中","confidence":0.79,"key_needs":"首次购车","info_complete":False},
+        {"name":"陈小姐","intent_model":"品牌AFree","budget":"20-30万","monthly_income":1.8,"down_payment":"5万","loan_term_preference":"36个月","risk_level":"中","confidence":0.79,"key_needs":"首次购车","info_complete":False},
     ]
     conn = get_db()
     conn.execute("DELETE FROM leads")
